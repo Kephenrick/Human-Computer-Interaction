@@ -1,0 +1,217 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+body{
+    background-color: #efefef;
+}
+
+header{
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #f60945;
+    z-index: 999;
+}
+
+.logo{
+    width: 30%;
+    float: left;
+}
+
+.navBar a{
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 27px 20px;
+    margin: 0px 1px;
+}
+
+.navBar a:hover{
+    background: #fff;
+    color: #000;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+footer{
+    width: 100%;
+    bottom: 0px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    background-color: #f60945;
+    z-index: 999;
+}
+
+footer .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 112px;
+    margin: 0 auto;
+    color: #000;
+}
+
+footer .row{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 16px;
+}
+
+footer .icons{
+    width: 32px;
+    height: 32px;
+    background-color: #fff;
+    border-radius: 32px;
+    margin-left: 16px;
+}
+
+footer .icons:hover{
+    background-color: #bcbcbc;
+    transition: 0.3s;
+}
+
+footer hr{
+    width: 80%;
+    height: 0.5px;
+    background-color: #000;
+    border: none;
+    margin-bottom: 16px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+footer #bottom{
+    align-items: flex-end;
+    color: #fff;
+}
+
+footer .contactus{
+    background-color: #fff;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 96px;
+    margin-right: 16px;
+}
+
+.contactus a{
+    text-decoration: none;
+    color: #000;
+    font-weight: 700;
+}
+
+footer .contactus:hover{
+    background: #bcbcbc;
+    transition: 0.3s;
+}
+
+footer p{
+    margin-left: 16px;
+}
+
+.form{
+    width: 80%;
+    margin-top: 180px;
+    margin-bottom: 200px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    background-color: #ffb1b1;
+    border-radius: 30px;
+    padding: 20px;
+}
+
+.form .row{
+    width: 80%;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.row .formlabel{
+    font-size: 16px;
+    font-weight: 300;
+    margin-bottom: 16px;
+    margin-top: 16px;
+}
+
+.form h1{
+    margin-top: 16px;
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.learnmore{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 48px;
+    margin-bottom: 16px;
+}
+
+.learnmore button{
+    background-color: #f60945;
+    border: none;
+    padding: 10px 25px;
+    color: #fff;
+    font-weight: 500;
+}
+
+.learnmore button:hover{
+    color: #000;
+    font-weight: 600;
+    background-color: #fff;
+    transition: 0.3s;
+}
+
+@media (max-width: 768px){
+    header{
+        width: 100%;
+        height: 50px;
+    }
+
+    .navBar a{
+        font-size: 12px;
+        padding: 17px 10px;
+        margin: 0px 1px;
+        margin-right: 0px;
+    }
+
+    footer{
+        width: 100%;
+    }
+
+    .container h1, p{
+        font-size: 12px;
+    }
+
+    .contactus{
+        padding: 4px 12px;
+    }
+
+    .contactus a{
+        font-size: 12px;
+    }
+
+    .headlogo{
+        height: 44px;
+        width: 154;
+    }
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="../CSS/ContactUs.css">
+    <script defer src="../JS/script.js"></script>
+</head>
+<body>
+    <!--HEADER & NAVBAR-->
+    <header class="header">
+        <a href="../HTML/Home.html" class="logo">
+            <img src="../IMG/backpng/Vkellog logo.png" class="headlogo" alt="Vkellogo">
+        </a>
+
+        <nav class="navBar">
+            <a href="../HTML/Products.html">Products</a>
+            <a href="../HTML/Recipes.html">Recipes</a>
+            <a href="../HTML/AboutUs.html">About Us</a>
+            <a href="../HTML/ContactUs.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <div id="error"></div>
+    <div class="form">
+        <div>
+            <h1>CONTACT FORM</h1>
+        </div>
+
+        <form action="../HTML/Home.html" method="GET">
+            <div class="row">
+                <label for="firstname" class="formlabel">First Name</label>
+                <input type="text" class="forminput" id="firstnameform" placeholder="Write Something...">
+    
+                <label for="lastname" class="formlabel">Last Name</label>
+                <input type="text" class="forminput" id="lastnameform" placeholder="Write Something...">
+    
+                <label for="email" class="formlabel">Email Address</label>
+                <input type="email" class="forminput" id="emailform" placeholder="Write Something..." required>
+    
+                <label for="phonenumber" class="formlabel">Phone Number</label>
+                <input type="text" class="forminput" id="phonenumberform" placeholder="Write Something...">
+    
+                <label for="reason" class="formlabel">Reason For Inquiry</label>
+                <textarea name="forminput" id="reasonform" cols="35" rows="5" placeholder="Write Something..."></textarea>
+            </div>
+
+            <div class="learnmore">
+                <button type="submit">SUBMIT</button>
+            </div>
+        </form>
+    </div>
+
+    <!--FOOTER-->
+    <div>
+        <footer>
+            <div class="container">
+                <div class="row">
+                    <img src="../IMG/backpng/Vkellog logo.png" class="headlogo" alt="Vkellogo">
+                </div>
+                <div>
+                    <h1>@ 2024 VKellog&apos;s Inc. All Rights Reserved</h1>
+                </div>
+                <div>
+                    <a href="https://instagram.com">
+                        <img src="../IMG/icons/Instagram icon.png" class="icons" alt="instagramlogo">
+                    </a>
+                    <a href="https://twitter.com">
+                        <img src="../IMG/icons/Twitter icon.png" class="icons" alt="twitterlogo">
+                    </a>
+                </div>
+            </div>
+            <div class="row">
+                <hr>
+            </div>
+            <div class="row" id="bottom">
+                <p>Privacy Notice<br>Terms & Services<br>Cookies & Preferences</p>
+                <button class="contactus">
+                    <a href="../HTML/ContactUs.html">Contact Us</a>
+                </button>
+            </div>
+        </footer>
+    </div>
+    <script src="../JS/script.js"></script>
+</body>
+</html>

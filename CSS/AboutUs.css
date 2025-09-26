@@ -1,0 +1,310 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+body{
+    background-color: #efefef;
+}
+
+header{
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #f60945;
+    z-index: 999;
+}
+
+.logo{
+    width: 30%;
+    float: left;
+}
+
+.navBar a{
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 27px 20px;
+    margin: 0px 1px;
+}
+
+.navBar a:hover{
+    background: #fff;
+    color: #000;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+footer{
+    width: 100%;
+    bottom: 0px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    background-color: #f60945;
+    z-index: 999;
+}
+
+footer .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 112px;
+    margin: 0 auto;
+    color: #000;
+}
+
+footer .row{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 16px;
+}
+
+footer .icons{
+    width: 32px;
+    height: 32px;
+    background-color: #fff;
+    border-radius: 32px;
+    margin-left: 16px;
+}
+
+footer .icons:hover{
+    background-color: #bcbcbc;
+    transition: 0.3s;
+}
+
+footer hr{
+    width: 80%;
+    height: 0.5px;
+    background-color: #000;
+    border: none;
+    margin-bottom: 16px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+footer #bottom{
+    align-items: flex-end;
+    color: #fff;
+}
+
+footer .contactus{
+    background-color: #fff;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 96px;
+    margin-right: 16px;
+}
+
+.contactus a{
+    text-decoration: none;
+    color: #000;
+    font-weight: 700;
+}
+
+footer .contactus:hover{
+    background: #bcbcbc;
+    transition: 0.3s;
+}
+
+footer p{
+    margin-left: 16px;
+}
+
+.banner{
+    width: 60%;
+    margin-top: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: auto;
+    margin-left: auto;
+    height: 40vh;
+}
+
+.banner .bannertext{
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    color: #000;
+    padding: 10px 10px;
+}
+
+.banner h1{
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.container .subcontainer{
+    align-items: center;
+    justify-content: center;
+    height: 564px;
+    width: 50%;
+}
+
+.subcontainer .subsubcontainer{
+    width: 80%;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.container #vision{
+    background-color: #6ddcff;
+}
+
+.container #mission{
+    background-color: #ffda58;
+}
+
+.subcontainer h3{
+    text-align: center;
+    padding: 16px;
+    font-size: 32px;
+    margin-top: 16px;
+    font-weight: 600;
+}
+
+.subcontainer h2{
+    text-align: left;
+    padding: 16px;
+    font-size: 40px;
+    margin-top: auto;
+    margin-bottom: auto;
+    font-weight: 800;
+}
+
+.values{
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.values .val{
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 16px;
+    padding: 10px;
+}
+
+.head h1{
+    font-size: 48px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.img .image{
+    width: 172px;
+    height: 172px;
+    border-radius: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.valtitle h1{
+    font-size: 32px;
+    text-align: center;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    font-weight: 700;
+}
+
+.valdesc p{
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 32px;
+    padding: 10px;
+}
+
+@media (max-width: 768px){
+    header{
+        width: 100%;
+        height: 50px;
+    }
+
+    .navBar a{
+        font-size: 12px;
+        padding: 17px 10px;
+        margin: 0px 1px;
+        margin-right: 0px;
+    }
+
+    footer{
+        width: 100%;
+    }
+
+    .container h1, p{
+        font-size: 12px;
+    }
+
+    .contactus{
+        padding: 4px 12px;
+    }
+
+    .contactus a{
+        font-size: 12px;
+    }
+
+    .headlogo{
+        height: 44px;
+        width: 154;
+    }
+
+    .banner .bannertext{
+        font-size: 8px;
+    }
+    
+    .banner h1{
+        font-size: 32px;
+    }
+
+    .subcontainer h3{
+        font-size: 24px;
+    }
+    
+    .subcontainer h2{
+        font-size: 32px;
+    }
+
+    .img .image{
+        width: 120px;
+        height: 120px;
+    }
+
+    .valtitle h1{
+        font-size: 24px;
+    }
+    
+    .valdesc p{
+        font-size: 8px;
+    }
+}

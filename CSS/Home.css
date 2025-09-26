@@ -1,0 +1,294 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+body{
+    background-color: #efefef;
+}
+
+header{
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #f60945;
+    z-index: 999;
+}
+
+.logo{
+    width: 30%;
+    float: left;
+}
+
+.navBar a{
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 27px 20px;
+    margin: 0px 1px;
+}
+
+.navBar a:hover{
+    background: #fff;
+    color: #000;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+footer{
+    width: 100%;
+    bottom: 0px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    background-color: #f60945;
+    z-index: 999;
+}
+
+footer .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 112px;
+    margin: 0 auto;
+    color: #000;
+}
+
+footer .row{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 16px;
+}
+
+footer .icons{
+    width: 32px;
+    height: 32px;
+    background-color: #fff;
+    border-radius: 32px;
+    margin-left: 16px;
+}
+
+footer .icons:hover{
+    background-color: #bcbcbc;
+    transition: 0.3s;
+}
+
+footer hr{
+    width: 80%;
+    height: 0.5px;
+    background-color: #000;
+    border: none;
+    margin-bottom: 16px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+footer #bottom{
+    align-items: flex-end;
+    color: #fff;
+}
+
+footer .contactus{
+    background-color: #fff;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 96px;
+    margin-right: 16px;
+}
+
+.contactus a{
+    text-decoration: none;
+    color: #000;
+    font-weight: 700;
+}
+
+footer .contactus:hover{
+    background: #bcbcbc;
+    transition: 0.3s;
+}
+
+footer p{
+    margin-left: 16px;
+}
+
+.banner{
+    margin-top: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.banner .bannertext{
+    margin-left: 150px;
+}
+
+.banner h1{
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+
+.banner p{
+    margin-bottom: 16px;
+}
+
+.banner .man{
+    margin-right: 100px;
+}
+
+.learnmore{
+    background-color: #f60945;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 96px;
+}
+
+.learnmore a{
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+}
+
+.learnmore:hover{
+    background-color: #fff;
+    transition: 0.3s;
+}
+
+.learnmore a:hover{
+    color: #000;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.best{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.best .bestbox{
+    height: 564px;
+    width: 100%;
+}
+
+.best #product{
+    background-color: #6ddcff;
+}
+
+.best #recipe{
+    background-color: #ffda58;
+}
+
+.bestbox h1{
+    text-align: center;
+    padding: 16px;
+    font-size: 48px;
+    margin-top: 16px;
+}
+
+.bestbox .boxsect{
+    margin-left: 16px;
+    margin-right: 16px;
+    bottom: 0px;
+}
+
+.bestbox h1{
+    font-size: 48px;
+    margin-top: 16px;
+}
+
+.boxsect .image{
+    width: 460px;
+    height: 420px;
+}
+
+@media (max-width: 768px){
+    header{
+        width: 100%;
+        height: 50px;
+    }
+
+    .navBar a{
+        font-size: 12px;
+        padding: 17px 10px;
+        margin: 0px 1px;
+        margin-right: 0px;
+    }
+
+    footer{
+        width: 100%;
+    }
+
+    .container h1, p{
+        font-size: 12px;
+    }
+
+    .contactus{
+        padding: 4px 12px;
+    }
+
+    .contactus a{
+        font-size: 12px;
+    }
+
+    .headlogo{
+        height: 44px;
+        width: 154;
+    }
+
+    .banner .bannertext{
+        margin-left: 50px;
+    }
+
+    .banner h1{
+        font-size: 24px;
+    }
+
+    .banner p{
+        font-size: 8px;
+    }
+
+    .banner .man{
+        margin-right: 20px;
+        margin-left: 20px;
+    }
+
+    .man .bannerman{
+        width: 300px;
+        height: 215px;
+    }
+
+    .learnmore{
+        padding: 5px 12px;
+        margin-bottom: 8px;
+    }
+
+    .learnmore a{
+        font-size: 12px;
+    }
+
+    .best .bestbox{
+        height: 300px;
+    }
+
+    .bestbox h1{
+        font-size: 24px;
+    }
+
+    .boxsect .image{
+        width: 170px;
+        height: 130px;
+    }
+}
